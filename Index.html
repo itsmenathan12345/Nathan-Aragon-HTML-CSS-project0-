@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shabu Salt Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+ 
+    <div class="product-images">
+        <img src=salt.jpg alt="Shabu Salt Premium" class="main-img">
+
+ 
+    </div>
+
+   
+    <div class="product-details">
+        <h1>shabu salt premium</h1>
+        <h2>₱199 250g</h2>
+        <h2>₱399 500g</h2>
+        <h2>₱499 1kg</h2>
+
+        <p>
+            Shabu Salt Premium is a high-quality natural sea salt harvested from clean ocean waters and rocks. 
+            Perfect for cooking, seasoning, and enhancing flavor in every dish.
+        </p>
+
+       
+        <label>Size:</label>
+        <select>
+            <option>250g</option>
+            <option>500g</option>
+            <option>1kg</option>
+        </select>
+
+        
+        <label>Quantity:</label>
+        <input type="number" value="1" min="1">
+
+
+        <button>Add to Cart</button>
+
+        
+        <div class="tabs">
+            <button onclick="showTab('desc')">Description</button>
+            <button onclick="showTab('reviews')">Reviews</button>
+        </div>
+
+       
+        <div id="desc" class="tab-content active">
+            <p>
+                Made from pure sea minerals, SeaSalt Premium ensures freshness and rich flavor. 
+                Ideal for home cooking and professional kitchens.
+            </p>
+        </div>
+
+        <div id="reviews" class="tab-content">
+            <p>⭐⭐⭐⭐⭐ - Great quality salt!</p>
+            <p>⭐⭐⭐⭐ - Worth the price.</p>
+            <p>⭐⭐⭐⭐⭐ - Perfect for cooking!</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function showTab(tab) {
+    document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+    document.getElementById(tab).classList.add('active');
+}
+
+function changeImage(element) {
+    document.getElementById("mainImage").src = element.src;
+}
+</script>
+
+</body>
+</html>
